@@ -4,8 +4,7 @@ updates:
 - package-ecosystem: github-actions
   directory: "/"
   schedule:
-    interval: weekly
-    day: tuesday
+    interval: monthly
     time: '09:00'
     timezone: America/New_York
   open-pull-requests-limit: 1
